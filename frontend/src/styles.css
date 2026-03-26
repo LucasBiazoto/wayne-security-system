@@ -1,0 +1,199 @@
+body {
+  margin: 0;
+  font-family: "Courier New", monospace;
+  background: #0d0d0d;
+  color: #00ffcc;
+}
+
+/* CENTRALIZAÇÃO LOGIN */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* CARD LOGIN */
+.card {
+  background: #111;
+  border: 1px solid #00ffcc;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px #00ffcc44;
+  width: 300px;
+}
+
+/* INPUT */
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background: #000;
+  border: 1px solid #00ffcc;
+  color: #00ffcc;
+  border-radius: 6px;
+}
+
+/* BOTÃO */
+button {
+  margin-top: 15px;
+  padding: 10px;
+  width: 100%;
+  background: transparent;
+  border: 1px solid #00ffcc;
+  color: #00ffcc;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #00ffcc;
+  color: black;
+  box-shadow: 0 0 15px #00ffcc;
+}
+
+/* ===================== */
+/* DASHBOARD LAYOUT */
+/* ===================== */
+
+.layout {
+  display: flex;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 220px;
+  height: 100vh;
+  background: #050505;
+  border-right: 1px solid #00ffcc;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  color: #00ffcc;
+  margin-bottom: 30px;
+}
+
+.sidebar button {
+  width: 100%;
+  margin-top: 10px;
+}
+
+/* CONTEÚDO */
+.content {
+  flex: 1;
+  padding: 20px;
+}
+
+/* HEADER */
+.header {
+  margin-bottom: 20px;
+}
+
+/* CARD DE RECURSO */
+.resource-card {
+  border: 1px solid #00ffcc;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #00ffcc33;
+}
+input {
+  margin-bottom: 10px;
+}
+
+/* ========================= */
+/* INPUT MELHORADO */
+/* ========================= */
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  background: #000;
+  border: 1px solid #00ffcc;
+  color: #00ffcc;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+/* efeito quando clica */
+input:focus {
+  outline: none;
+  border-color: #00ffff;
+  box-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff33;
+}
+
+/* ========================= */
+/* BOTÃO COM ANIMAÇÃO */
+/* ========================= */
+
+button {
+  margin-top: 10px;
+  padding: 10px;
+  width: 100%;
+  background: transparent;
+  border: 1px solid #00ffcc;
+  color: #00ffcc;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+/* hover animado */
+button:hover {
+  background: #00ffcc;
+  color: black;
+  box-shadow: 0 0 10px #00ffcc, 0 0 20px #00ffcc;
+  transform: scale(1.05);
+}
+
+/* clique */
+button:active {
+  transform: scale(0.98);
+}
+
+/* ========================= */
+/* ANIMAÇÃO GLOW */
+/* ========================= */
+
+@keyframes pulseGlow {
+  0% {
+    box-shadow: 0 0 5px #00ffcc;
+  }
+  50% {
+    box-shadow: 0 0 20px #00ffcc;
+  }
+  100% {
+    box-shadow: 0 0 5px #00ffcc;
+  }
+}
+
+/* aplicar glow em cards */
+.card {
+  animation: pulseGlow 3s infinite;
+}
+
+/* MENSAGEM */
+.message {
+  margin-bottom: 15px;
+  color: #00ffcc;
+  font-weight: bold;
+}
+
+/* LOADER */
+.loader {
+  border: 4px solid #111;
+  border-top: 4px solid #00ffcc;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+  margin-top: 20px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
